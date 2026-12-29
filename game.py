@@ -30,6 +30,12 @@ ball = GameSprite('tennis_ball.png', 200, 200, 4, 50, 50)
 racket1 = GameSprite('racket.png', 30, 200, 4, 50, 150)
 racket2 = GameSprite('racket.png', 520, 200, 4, 50, 150)
 
+font.init()
+font = font.Font(None, 35)
+lose1 = font.render('PLAYER 1 LOSE!', True, (18, 59, 54))
+lose2 = font.render('PLAYER 2 LOSE!', True, (18, 59, 54))
+
+
 
 
 
